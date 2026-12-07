@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.24-2026.11.1
+ARG BUILD_FROM=ghcr.io/seb5594/home-assistant-base-python:3.14-alpine3.25
 
 FROM ${BUILD_FROM}
 

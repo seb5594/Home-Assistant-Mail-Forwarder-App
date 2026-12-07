@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/static/v1?label=stage&amp;message=stable&amp;color=2F855A&amp;style=flat" alt="stage" height="20">
   <img src="https://img.shields.io/static/v1?label=ingress&amp;message=enabled&amp;color=7C3AED&amp;style=flat" alt="ingress" height="20">
   <img src="https://img.shields.io/static/v1?label=arch%20%26%20size&amp;message=amd64%2041.7%20%C2%B7%20aarch64%2041.9%20%C2%B7%20armv7%2038.9%20%C2%B7%20armhf%2039.9%20%C2%B7%20i386%2041.7%20MiB&amp;color=157F71&amp;style=flat" alt="arch &amp; size" height="20">
-  <a href="https://github.com/seb5594/home-assistant-base-multi-arch"><img src="https://img.shields.io/static/v1?label=base%20image&amp;message=3.14-alpine3.24-2026.11.1&amp;color=1877A5&amp;style=flat" alt="base image" height="20"></a><br>
+  <a href="https://github.com/seb5594/home-assistant-base-multi-arch"><img src="https://img.shields.io/static/v1?label=base%20image&amp;message=3.14-alpine3.25&amp;color=1877A5&amp;style=flat" alt="base image" height="20"></a><br>
   <a href="https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/seb5594/Home-Assistant-Mail-Forwarder-App/ci.yml?branch=main&amp;label=checks&amp;style=flat" alt="checks" height="20"></a>
   <img src="https://img.shields.io/static/v1?label=runtime%20tests&amp;message=15%20passed&amp;color=2F855A&amp;style=flat" alt="runtime tests" height="20">
   <a href="https://github.com/seb5594/Home-Assistant-Apps/issues"><img src="https://img.shields.io/github/issues/seb5594/Home-Assistant-Mail-Forwarder-App?label=issues&amp;style=flat" alt="issues" height="20"></a><br>
