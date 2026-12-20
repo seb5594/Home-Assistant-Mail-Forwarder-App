@@ -59,11 +59,13 @@ function drawFooter() {
       setLanguage(code);
       ctx.render(true);
     } }, code.toUpperCase())));
-  clear(document.getElementById('footer-credit')).append(
-    ...rich('footer.developed'), h('br'), t('footer.made_before'), ' ', h('span', { class: 'heart', 'aria-label': 'love' }, '♥'), ' ', t('footer.made_after'));
   clear(document.getElementById('footer-buttons')).append(
-    h('a', { class: 'button button-outline', href: 'https://github.com/seb5594/Home-Assistant-Apps', target: '_blank', rel: 'noopener' }, t('footer.more')),
-    h('a', { class: 'button button-outline', href: 'https://buymeacoffee.com/seb5594', target: '_blank', rel: 'noopener' }, t('footer.support')));
+    h('a', { class: 'button button-outline', href: 'https://github.com/seb5594/Home-Assistant-Hub', target: '_blank', rel: 'noopener noreferrer' }, 'Take a look at my other Home Assistant Projects!'),
+    h('a', { class: 'button button-outline', href: 'https://PayPal.me/seb5594', target: '_blank', rel: 'noopener noreferrer' }, '☕ Support my work 🍺'));
+  clear(document.getElementById('footer-credit')).append(
+    h('a', { href: 'https://github.com/seb5594/Home-Assistant-Mail-Forwarder-App', target: '_blank', rel: 'noopener noreferrer' }, 'Application developed by seb5594 (Sebastian Schmidt)'),
+    h('br'),
+    h('a', { href: 'https://github.com/seb5594', target: '_blank', rel: 'noopener noreferrer' }, 'Made with ❤️‍🔥 in Germany 🇩🇪'));
 }
 
 function isEditing() {
