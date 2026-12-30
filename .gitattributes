@@ -1,0 +1,3 @@
+# GitHub Actions workflow YAML uses LF on every platform.
+.github/workflows/*.yml text eol=lf
+.github/workflows/*.yaml text eol=lf
