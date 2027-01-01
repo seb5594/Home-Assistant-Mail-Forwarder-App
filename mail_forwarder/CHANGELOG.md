@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027.01.01
+
+* Update the Home Assistant base to Python 3.14 / Alpine 3.25, release 2026.12.0, with all five declared architectures.
+* Refresh the web UI footer.
+
 ## 2026.11.20.4
 
 * ✅ The app is no longer marked as experimental.
